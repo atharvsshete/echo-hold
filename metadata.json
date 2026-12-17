@@ -1,0 +1,10 @@
+{
+  "uuid": "echo-hold@local",
+  "name": "Echo Hold to Dictate",
+  "description": "Hold Super+Left Alt to dictate with Echo (with double-tap hands-free lock and Wayland virtual keyboard paste bridge).",
+  "url": "https://github.com/atharvsshete/echo-hold",
+  "shell-version": [
+    "51"
+  ],
+  "version": 1
+}
